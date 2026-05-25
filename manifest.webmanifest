@@ -1,0 +1,14 @@
+{
+  "name": "Pädagogik Interaktiv · Lehramt Modul B Trainer 2026",
+  "short_name": "Modul B",
+  "description": "Interaktive Lehramt-Modul-B-Lernapp mit 1050 Aufgaben, Fächer-System, Mini-Vorprüfung und Prüfungsmodus.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
